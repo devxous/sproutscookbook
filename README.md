@@ -16,6 +16,7 @@ sprout's cookbook wouldn't exist without these lovely things !
 | ✏️ **graphics & design** | Canva — used for readme visuals and layout graphics |
 
 > this bot is for personal/fan use only and is not affiliated in any way with the official Dandy's World team.
+> this bot is NOT for commercial use.
 
 ## 💕 important notes
 
