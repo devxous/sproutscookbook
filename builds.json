@@ -1,0 +1,236 @@
+{
+  "Tisha": {
+    "hex_color": "#67C8C8",
+    "bio": "Tisha is one of the Side Characters in Dandy's World! She is the pre-requisite toon required to unlock the Main \"Shelly\"! Her skill is \"Tidy Up\" which increases movement speed by 25% for 5s.",
+    "suggested_trinkets": ["Dog Plush", "Magnifying Glass"],
+    "optional_trinkets": ["Veemote", "Speedy Shoes"]
+  },
+  "Astro": {
+    "hex_color": "#3E348A",
+    "bio": "Astro is one of the Main Characters in Dandy's World! His main requirement is to meet Twisted Dandy once. Why Dandy? Well, Astro and Dandy are best friends after all!",
+    "suggested_trinkets": ["Pink Bow", "Magnifying Glass"],
+    "optional_trinkets": ["Veemote", "Train Whistle"]
+  },
+  "Shelly": {
+    "hex_color": "#DAA69F",
+    "bio": "Shelly is one of the Main Characters in Dandy's World! She is unlocked by reaching 100% research on Twisted Shelly and completing Tisha's mastery.",
+    "suggested_trinkets": ["Veemote", "Magnifying Glass"],
+    "optional_trinkets": ["Pink Bow", "Participation Award"]
+  },
+  "Vee": {
+    "hex_color": "#6CB883",
+    "bio": "Vee is one of the Main Characters in Dandy's World! She is a TV-headed toon who hosts her own trivia gameshow inside Gardenview.",
+    "suggested_trinkets": ["Veemote", "Dog Plush"],
+    "optional_trinkets": ["Magnifying Glass", "Train Whistle"]
+  },
+  "Sprout": {
+    "hex_color": "#C06887",
+    "bio": "Sprout is one of the Main Characters in Dandy's World! A strawberry-like toon and best friends with Cosmo, he is the team healer. His skill \"Sprout Out\" allows him to heal nearby allies — just don't let his twisted form catch you!",
+    "suggested_trinkets": ["Veemote", "Dog Plush"],
+    "optional_trinkets": ["Dandy Plush", "Fancy Purse"]
+  },
+  "Pebble": {
+    "hex_color": "#56454B",
+    "bio": "Pebble is one of the Main Characters in Dandy's World! Full name Pebble Dancifer Jr., he is a dog-like rock toon literally one of the cutest toon in the game.",
+    "suggested_trinkets": ["Dog Plush", "Train Whistle"],
+    "optional_trinkets": ["Veemote", "Speedy Shoes"]
+  },
+  "Bobette": {
+    "hex_color": "#C8494B",
+    "bio": "Bobette is one of the Holiday Main Characters in Dandy's World available during the Christmas Event! She's similar to Astro in terms of buffing stamina but she got her own perks!",
+    "suggested_trinkets": ["Pink Bow", "Magnifying Glass"],
+    "optional_trinkets": ["Toy Kit", "Veemote"]
+  },
+  "Bassie": {
+    "hex_color": "#69367B",
+    "bio": "Bassie is one of the Holiday Main Characters in Dandy's World available during the Easter Event! She's just an easter basket trying her best.",
+    "suggested_trinkets": ["Feather Duster", "Dog Plush"],
+    "optional_trinkets": ["Veemote", "Train Whistle"]
+  },
+  "Gourdy": {
+    "hex_color": "#D4761E",
+    "bio": "Gourdy is one of the Holiday Main Characters in Dandy's World available during the Halloween Event! He's a pumpkin with pretty decent stats and skills.",
+    "suggested_trinkets": ["Magnifying Glass", "Dog Plush"],
+    "optional_trinkets": ["Veemote", "Speedy Shoes"]
+  },
+  "Boxten": {
+    "hex_color": "#6B4FA0",
+    "bio": "Boxten is one of the two Starter Toons in Dandy's World available alongside Poppy!",
+    "suggested_trinkets": ["Pink Bow", "Magnifying Glass"],
+    "optional_trinkets": ["Wrench", "Speedy Shoes"]
+  },
+  "Poppy": {
+    "hex_color": "#E881A6",
+    "bio": "Poppy is one of the two Starter Toons in Dandy's World available alongside Boxten!",
+    "suggested_trinkets": ["Pink Bow", "Wrench"],
+    "optional_trinkets": ["Speedy Shoes", "Magnifying Glass"]
+  },
+  "Brightney": {
+    "hex_color": "#D4447A",
+    "bio": "Brightney is one of the Side Characters in Dandy's World! She is an intelligent magenta lamp toon who really shines during Blackouts.",
+    "suggested_trinkets": ["Spare Bulb", "Dog Plush"],
+    "optional_trinkets": ["Magnifying Glass", "Diary"]
+  },
+  "Goob": {
+    "hex_color": "#4A90C4",
+    "bio": "Goob is one of the Side Characters in Dandy's World! He is a friendly blue bear-like toon who loves giving hugs.",
+    "suggested_trinkets": ["Dog Plush", "Magnifying Glass"],
+    "optional_trinkets": ["Veemote", "Speedy Shoes"]
+  },
+  "Rodger": {
+    "hex_color": "#4F1564",
+    "bio": "Rodger is one of the Side Characters in Dandy's World! He is a detective-themed toon with a magnifying glass who is always on the case.",
+    "suggested_trinkets": ["Magnifying Glass", "Dog Plush"],
+    "optional_trinkets": ["Research Map", "Veemote"]
+  },
+  "Scraps": {
+    "hex_color": "#D4A843",
+    "bio": "Scraps is one of the Side Characters in Dandy's World! She is a papery, mischievous toon and Goob's sister!",
+    "suggested_trinkets": ["Pink Bow", "Magnifying Glass"],
+    "optional_trinkets": ["Blue Bandana", "Thinking Cap"]
+  },
+  "Toodles": {
+    "hex_color": "#39323B",
+    "bio": "Toodles is one of the Side Characters in Dandy's World! She is a small, childlike toon who carries a bag full of random surprises.",
+    "suggested_trinkets": ["Pink Bow", "Magnifying Glass"],
+    "optional_trinkets": ["Lucky Coin", "Peppermint Icing"]
+  },
+  "Flutter": {
+    "hex_color": "#C490D1",
+    "bio": "Flutter is one of the Side Characters in Dandy's World! She is a gentle purple butterfly toon and best friends with Gigi.",
+    "suggested_trinkets": ["Dog Plush", "Magnifying Glass"],
+    "optional_trinkets": ["Thinking Cap", "Mime Makeup"]
+  },
+  "Teagan": {
+    "hex_color": "#8B5E3C",
+    "bio": "Teagan is one of the Side Characters in Dandy's World! She is a cozy teacup toon who is always ready to serve a warm cup.",
+    "suggested_trinkets": ["Pink Bow", "Pull Toy"],
+    "optional_trinkets": ["Veemote", "Magnifying Glass"]
+  },
+  "Glisten": {
+    "hex_color": "#838B4D",
+    "bio": "Glisten is one of the Side Characters in Dandy's World! He's an extractor that can travel through a mirror to instantly teleport to a targeted Toon (Cooldown: 100s) A small tip! Use his ability when running out of stamina while being chased by a twisted or getting to elevator.",
+    "suggested_trinkets": ["Vanity Mirror", "Speedy Shoes"],
+    "optional_trinkets": ["Pink Bow", "Stress Ball"]
+  },
+  "Cosmo": {
+    "hex_color": "#8B4A3C",
+    "bio": "Cosmo is one of the Side Characters in Dandy's World! He is a swiss roll pastry toon and Sprout's best friend and right-hand chef.",
+    "suggested_trinkets": ["Thinking Cap", "Dog Plush"],
+    "optional_trinkets": ["Veemote", "Mime Makeup"]
+  },
+  "Finn": {
+    "hex_color": "#4A7FA5",
+    "bio": "Finn is one of the Side Characters in Dandy's World! Fish goes bloo bloop.",
+    "suggested_trinkets": ["Pink Bow", "Magnifying Glass"],
+    "optional_trinkets": ["Speedy Shoes", "Clown Horn"]
+  },
+  "Gigi": {
+    "hex_color": "#424E9C",
+    "bio": "Gigi is one of the Side Characters in Dandy's World! The literal meaning of gacha addict basically.",
+    "suggested_trinkets": ["Pink Bow", "Cooler"],
+    "optional_trinkets": ["Magnifying Glass", "Speedy Shoes"]
+  },
+  "Connie": {
+    "hex_color": "#ADD8E6",
+    "bio": "Connie is one of the Side Characters in Dandy's World! She is a ghost-like toon and Soulvester's twin!",
+    "suggested_trinkets": ["Pink Bow", "Magnifying Glass"],
+    "optional_trinkets": ["Mime Makeup", "Speedy Shoes"]
+  },
+  "Looey": {
+    "hex_color": "#F5D050",
+    "bio": "Looey is one of the Side Characters in Dandy's World! He is a cheerful yellow balloon!",
+    "suggested_trinkets": ["Dog Plush", "Train Whistle"],
+    "optional_trinkets": ["Savory Charm", "Speedy Shoes"]
+  },
+  "Yatta": {
+    "hex_color": "#914681",
+    "bio": "Yatta is one of the Side Characters in Dandy's World! She is a vibrant piñata who loves to speak in CAPS because SHE CAN!",
+    "suggested_trinkets": ["Magnifying Glass", "Dog Plush"],
+    "optional_trinkets": ["Veemote", "Feather Duster"]
+  },
+  "Blot": {
+    "hex_color": "#332830",
+    "bio": "Blot is one of the Side Characters in Dandy's World! Lil guy speaks in reverse by the way!",
+    "suggested_trinkets": ["Veemote", "Dog Plush"],
+    "optional_trinkets": ["Wrench", "Mime Makeup"]
+  },
+  "Brusha": {
+    "hex_color": "#D45FA0",
+    "bio": "Brusha is one of the Side Characters in Dandy's World! She is an artistic paintbrush toon with a bit of an ego.",
+    "suggested_trinkets": ["Magnifying Glass", "Veemote"],
+    "optional_trinkets": ["Wrench", "Dog Plush"]
+  },
+  "Squirm": {
+    "hex_color": "#7AB648",
+    "bio": "Squirm is one of the Side Characters in Dandy's World! He is a bookworm toon who literally eats books...",
+    "suggested_trinkets": ["Dog Plush", "Speedy Shoes"],
+    "optional_trinkets": ["Veemote", "Wrench"]
+  },
+  "Shrimpo": {
+    "hex_color": "#F4A460",
+    "bio": "Shrimpo is one of the Side Characters in Dandy's World! He's a troll atp.",
+    "suggested_trinkets": ["Thinking Cap", "Mime Makeup"],
+    "optional_trinkets": ["Speedy Shoes", "Pink Bow"]
+  },
+  "Razzle & Dazzle": {
+    "hex_color": "#603233",
+    "bio": "Razzle & Dazzle are one of the Side Characters in Dandy's World! Check in game for their interesting dynamic.",
+    "suggested_trinkets": ["Wrench", "Speedy Shoes"],
+    "optional_trinkets": ["Pink Bow", "Veemote"]
+  },
+  "Coal": {
+    "hex_color": "#3A3A3A",
+    "bio": "Coal is one of the Holiday Toons in Dandy's World available during the Christmas Event!",
+    "suggested_trinkets": ["Dog Plush", "Speedy Shoes"],
+    "optional_trinkets": ["Magnifying Glass", "Scrapbook"]
+  },
+  "Ginger": {
+    "hex_color": "#C87840",
+    "bio": "Ginger is one of the Holiday Toons in Dandy's World available during the Christmas Event! She is Cosmo's cousin!",
+    "suggested_trinkets": ["Pink Bow", "Magnifying Glass"],
+    "optional_trinkets": ["Speedy Shoes", "Veemote"]
+  },
+  "Rudie": {
+    "hex_color": "#D43030",
+    "bio": "Rudie is one of the Holiday Toons in Dandy's World available during the Christmas Event! He is a reindeer toon with a glowing red nose!",
+    "suggested_trinkets": ["Magnifying Glass", "Speedy Shoes"],
+    "optional_trinkets": ["Veemote", "Peppermint Icing"]
+  },
+  "Cocoa": {
+    "hex_color": "#8B4513",
+    "bio": "Cocoa is one of the Holiday Toons in Dandy's World available during the Easter Event! She's just a friendly bunny!",
+    "suggested_trinkets": ["Dog Plush", "Veemote"],
+    "optional_trinkets": ["Magnifying Glass", "Speedy Shoes"]
+  },
+  "Eggson": {
+    "hex_color": "#F0E080",
+    "bio": "Eggson is one of the Holiday Toons in Dandy's World available during the Easter Event! He is just an oldie egg trying!",
+    "suggested_trinkets": ["Wrench", "Dog Plush"],
+    "optional_trinkets": ["Pink Bow", "Speedy Shoes"]
+  },
+  "Flyte": {
+    "hex_color": "#90C8E8",
+    "bio": "Flyte is one of the Holiday Toons in Dandy's World available during the Easter Event!",
+    "suggested_trinkets": ["Dog Plush", "Magnifying Glass"],
+    "optional_trinkets": ["Veemote", "Wrench"]
+  },
+  "Eclipse": {
+    "hex_color": "#5070A0",
+    "bio": "Eclipse is one of the Holiday Toons in Dandy's World available during the Halloween Event!",
+    "suggested_trinkets": ["Dog Plush", "Train Whistle"],
+    "optional_trinkets": ["Speedy Shoes", "Veemote"]
+  },
+  "Ribecca": {
+    "hex_color": "#C84870",
+    "bio": "Ribecca is one of the Holiday Toons in Dandy's World available during the Halloween Event!",
+    "suggested_trinkets": ["Speedy Shoes", "Veemote"],
+    "optional_trinkets": ["Train Whistle", "Pink Bow"]
+  },
+  "Soulvester": {
+    "hex_color": "#204030",
+    "bio": "Soulvester is one of the Holiday Toons in Dandy's World available during the Halloween Event!",
+    "suggested_trinkets": ["Veemote", "Wrench"],
+    "optional_trinkets": ["Soul Sword", "Magnifying Glass"]
+  }
+}
